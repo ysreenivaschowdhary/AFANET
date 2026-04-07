@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFANet | ECG Arrhythmia Detection</title>
+    <meta name="description"
+        content="AFANet: End-to-End Adaptive Fusion Attention Network for Efficient and Balanced ECG Arrhythmia Detection">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-grid"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="neon-cyan">AFA</span>Net<span class="pulse-dot"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#how-it-works">How We Work</a></li>
+                <li><a href="#architecture">Architecture</a></li>
+                <li><a href="#analyze" class="btn btn-outline" id="nav-btn">Start Analysis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-padding">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge">Next-Gen Cardiology Tech</div>
+                    <h1 class="hero-title">Adaptive Fusion <br> Attention Network</h1>
+                    <p class="hero-subtitle">
+                        End-to-End efficient and balanced ECG arrhythmia detection powered by deep learning.
+                        Achieve clinical-grade diagnostics in seconds.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#analyze" class="btn btn-glow">Analyze ECG Now</a>
+                        <a href="#architecture" class="btn btn-secondary">Read the Paper</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="monitor-glass">
+                        <div class="monitor-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="monitor-title">Live Patient Monitoring</span>
+                        </div>
+                        <div class="monitor-body">
+                            <svg class="ecg-line" viewBox="0 0 500 100" preserveAspectRatio="none">
+                                <polyline points="
+                                    0,50 
+                                    50,50 
+                                    60,40 
+                                    75,50 
+                                    100,50 
+                                    110,65 
+                                    125,10 
+                                    140,80 
+                                    155,50 
+                                    170,50 
+                                    185,55 
+                                    200,50 
+                                    250,50 
+                                    260,40 
+                                    275,50 
+                                    300,50 
+                                    310,65 
+                                    325,10 
+                                    340,80 
+                                    355,50 
+                                    370,50 
+                                    385,55 
+                                    400,50
+                                    450,50
+                                    500,50" />
+                            </svg>
+                        </div>
+                        <div class="monitor-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Features -->
+        <section id="architecture" class="features section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">The <span class="neon-violet">AFANet</span> Architecture</h2>
+                    <p class="section-desc">Pioneering a balanced approach to multi-class arrhythmia detection.</p>
+                </div>
+
+                <div class="grid grid-3">
+                    <div class="card glass-card">
+                        <div class="card-icon cyan-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <h3>Adaptive Fusion</h3>
+                        <p>Dynamically integrates spatial and temporal features of electrocardiograms.</p>
+                    </div>
+                    <div class="card glass-card">
+                        <div class="card-icon violet-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Imbalanced Data Resilient</h3>
+                        <p>Maintains high classification performance across underrepresented cardiac ailments.</p>
+                    </div>
+                    <div class="card glass-card">
+                        <div class="card-icon cyan-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path>
+                            </svg>
+                        </div>
+                        <h3>End-to-End Pipeline</h3>
+                        <p>Eliminates complex preprocessing relying instead on deep feature extraction arrays.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analyze Interface -->
+        <section id="analyze" class="analyze section-padding">
+            <div class="container">
+                <div class="glass-panel analyze-panel">
+                    <div class="analyze-layout">
+                        <div class="upload-area" id="upload-zone">
+                            <div class="upload-content">
+                                <svg class="upload-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12">
+                                    </path>
+                                </svg>
+                                <h3>Upload ECG Data</h3>
+                                <p class="text-sm text-muted">Drag & drop CSV/MAT files or click to browse</p>
+                                <button class="btn btn-outline small-btn mt-4">Select Files</button>
+                                <input type="file" id="file-input" hidden accept=".csv,.txt,.mat">
+                            </div>
+                            <!-- Simulation State -->
+                            <div class="scanning-state hidden" id="scanning-state">
+                                <div class="scanning-loader"></div>
+                                <h3 class="mt-4">Analyzing with AFANet...</h3>
+                                <p class="text-sm neon-cyan" id="loading-text">Extracting spatial features...</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="progress-fill"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Results Dashboard -->
+                        <div class="results-area blur-layer" id="results-area">
+                            <div class="results-header">
+                                <h3>Detection Report</h3>
+                                <span class="status-badge" id="result-status">Awaiting Data</span>
+                            </div>
+
+                            <div class="metrics-grid">
+                                <div class="metric-box">
+                                    <span class="metric-label">Diagnosis</span>
+                                    <strong class="metric-value" id="res-class">-</strong>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-label">Confidence</span>
+                                    <strong class="metric-value highlight" id="res-conf">-</strong>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-label">Arrhythmia Type</span>
+                                    <strong class="metric-value" id="res-type">-</strong>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-label">Heart Rate</span>
+                                    <strong class="metric-value" id="res-bpm">-</strong>
+                                </div>
+                            </div>
+
+                            <div class="probability-chart mt-4">
+                                <div class="chart-bar">
+                                    <div class="bar-info">
+                                        <span>Normal (N)</span>
+                                        <span id="prob-n">--%</span>
+                                    </div>
+                                    <div class="bar-track">
+                                        <div class="bar-fill cyan" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                                <div class="chart-bar mt-2">
+                                    <div class="bar-info">
+                                        <span>Atrial Fibrillation (AF)</span>
+                                        <span id="prob-af">--%</span>
+                                    </div>
+                                    <div class="bar-track">
+                                        <div class="bar-fill violet" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                                <div class="chart-bar mt-2">
+                                    <div class="bar-info">
+                                        <span>Premature Ventricular Contraction (PVC)</span>
+                                        <span id="prob-pvc">--%</span>
+                                    </div>
+                                    <div class="bar-track">
+                                        <div class="bar-fill" style="width: 0%"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-4 text-center">
+                                <a href="#" class="btn btn-secondary small-btn w-100 disabled" id="download-btn">Export
+                                    Full Report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p class="text-muted">© 2026 AFANet Project by G. Guru Mahesh, Y. Sreenivas Chowdhary, A. Siva Charan.All
+                rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
